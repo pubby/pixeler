@@ -47,7 +47,7 @@ override CXXFLAGS+= \
   -Wno-unused-parameter \
   -Wno-narrowing \
   -Wno-missing-field-initializers \
-  -fmax-errors=3 \
+  -ferror-limit=3 \
   -ftemplate-depth=100 \
   -pipe \
   -g \
